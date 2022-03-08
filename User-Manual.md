@@ -31,7 +31,6 @@ https://github.com/cs130-w22/Group-A7.git
 ## Install Requirements
 
 ``` 
-
 cd frontend 
 
 npm install
@@ -39,7 +38,6 @@ npm install
 cd ../backend
 
 pip install -r requirements.txt
-
 ```
 
 ## Migrate Database Models
