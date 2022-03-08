@@ -49,3 +49,19 @@ python3 manage.py makemigrations
 python3 manage.py migrate
 ```
 
+## Run Backend Server
+ 
+```
+python3 manage.py
+```
+
+## Run Frontend
+ 
+In a new terminal, 
+
+```
+cd ../frontend
+npm start
+```
+
+This should redirect you to a webpage running on the local machine.
