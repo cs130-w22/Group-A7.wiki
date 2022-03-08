@@ -22,4 +22,20 @@ The user can select a location, date, time, and size of party and view a list of
 ## Reserve Page
 Here, the user can enter a restaurant name and find reservation details.
 
+# Installation and Local Deployment
+
+## Clone Repository
+
+https://github.com/cs130-w22/Group-A7.git
+
+## Install Requirements
+
+`cd frontend`
+`npm install`
+`cd ../backend`
+`pip install -r requirements.txt`
+
+## Migrate Database Models
+
+
 
