@@ -102,3 +102,5 @@ npm start
 ```
 
 This should redirect you to a webpage running on the local machine.
+
+Production deployment requires creating a static build using ```npm build``` and serving it from the backend by configuring the Django application to serve the templated version of the generated "index.html" file as the base "\" url route. Then only the Django server needs to be run, and it can be deployed on any machine. There's a decent amount of configuration required, so ask us for more information! Local deployment should be sufficient to view and test out functionality.
