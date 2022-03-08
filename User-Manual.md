@@ -58,6 +58,7 @@ git clone https://github.com/cs130-w22/Group-A7.git
 
 ## Install Requirements
 
+Frontend requirements
 ``` 
 cd frontend 
 
@@ -73,6 +74,7 @@ python3 -m venv <env-name>
 source <env-name>/bin/activate
 ```
 
+Backend Requirements
 ```
 pip install -r requirements.txt
 ```
