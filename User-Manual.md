@@ -30,7 +30,7 @@ https://github.com/cs130-w22/Group-A7.git
 
 ## Install Requirements
 
-`cd frontend`
+``` cd frontend ```
 `npm install`
 `cd ../backend`
 `pip install -r requirements.txt`
