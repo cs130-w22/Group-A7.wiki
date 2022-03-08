@@ -52,7 +52,7 @@ python3 manage.py migrate
 ## Run Backend Server
  
 ```
-python3 manage.py
+python3 manage.py runserver
 ```
 
 ## Run Frontend
