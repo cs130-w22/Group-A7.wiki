@@ -64,7 +64,16 @@ cd frontend
 npm install
 
 cd ../backend
+```
 
+OPTIONAL: Activate Virtual Environment: 
+
+```
+python3 -m venv <env-name>
+source <env-name>/bin/activate
+```
+
+```
 pip install -r requirements.txt
 ```
 
