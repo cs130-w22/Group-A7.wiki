@@ -26,7 +26,9 @@ Here, the user can enter a restaurant name and find reservation details.
 
 ## Clone Repository
 
-https://github.com/cs130-w22/Group-A7.git
+```
+git clone https://github.com/cs130-w22/Group-A7.git
+```
 
 ## Install Requirements
 
@@ -42,5 +44,8 @@ pip install -r requirements.txt
 
 ## Migrate Database Models
 
-
+```
+python3 manage.py makemigrations
+python3 manage.py migrate
+```
 
